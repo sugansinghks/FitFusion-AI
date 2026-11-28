@@ -1276,6 +1276,14 @@ with st.sidebar:
 
 st.html('<div id="ff-page-top"></div>')
 
+# GitHub source link, visible on authenticated pages.
+render_html("""
+<a class="ff-github-link" href="https://github.com/sugansinghks/FitFusion-AI/blob/main/app.py"
+   target="_blank" rel="noopener noreferrer" title="View app.py on GitHub">
+    <span class="ff-github-icon" aria-hidden="true"></span><span>GitHub</span>
+</a>
+""")
+
 chat_title = (
 
     active_conv.get("title", "New conversation")
