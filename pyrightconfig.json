@@ -1,5 +1,8 @@
 {
-  "extraPaths": [
-    "./src"
-  ]
+    "include": ["."],
+    "exclude": [
+        ".venv",
+        "**/__pycache__"
+    ],
+    "extraPaths": ["./src"]
 }

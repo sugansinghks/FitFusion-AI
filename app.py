@@ -754,21 +754,7 @@ if st.session_state.authenticated_user is None:
 
                         )
 
-                        if isinstance(result, tuple):
-
-                            if len(result) == 2:
-
-                                success, message = result
-
-                            else:
-
-                                success, message = result[:2]
-
-                        else:
-
-                            success = bool(result)
-
-                            message = "Account created."
+                        success, message = result
 
                         if success:
 
@@ -1134,7 +1120,8 @@ with st.sidebar:
 
         if st.button("Save name", key=f"save_rename_{cid}", type="primary"):
 
-            if new_title.strip() and rename_conversation(user_id, cid, new_title.strip()):
+            clean_title = (new_title or "").strip()
+            if clean_title and rename_conversation(user_id, cid, clean_title):
                 st.session_state.pop("history_cache", None)
 
                 st.rerun()
@@ -1276,14 +1263,6 @@ with st.sidebar:
 
 st.html('<div id="ff-page-top"></div>')
 
-# GitHub source link, visible on authenticated pages.
-render_html("""
-<a class="ff-github-link" href="https://github.com/sugansinghks/FitFusion-AI/blob/main/app.py"
-   target="_blank" rel="noopener noreferrer" title="View app.py on GitHub">
-    <span class="ff-github-icon" aria-hidden="true"></span><span>GitHub</span>
-</a>
-""")
-
 chat_title = (
 
     active_conv.get("title", "New conversation")
@@ -1299,6 +1278,11 @@ render_html(
     f"""
 
     <div class="main-header">
+
+        <a class="ff-github-link" href="https://github.com/sugansinghks/FitFusion-AI/blob/main/app.py"
+           target="_blank" rel="noopener noreferrer" title="View app.py on GitHub">
+            <span class="ff-github-icon" aria-hidden="true"></span><span>GitHub</span>
+        </a>
 
         <div class="main-brand"><span class="header-logo"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FitFusion FF logo"><rect width="100" height="100" rx="18" fill="#191919"/><path d="M12 10L46 31V77L35 70V53L23 45V34L35 42V37L12 23Z M88 10L54 31V77L65 70V53L77 45V34L65 42V37L88 23Z" fill="#f4f2ed"/><path d="M12 30L21 36V65L50 84L79 65V36L88 30V71L50 96L12 71Z" fill="#d0ccc4"/></svg></span>
 
@@ -1893,9 +1877,9 @@ render_html(
 
     <div class="app-footer">
 
-        © 2026 <b>FitFusion AI</b> ·
-
-        Fitness intelligence powered by AI
+        © 2026 <b>FitFusion AI</b>. All rights reserved.<br>
+        Built with Python, Streamlit &amp; Generative AI.<br>
+        <a href="https://github.com/sugansinghks/FitFusion-AI" target="_blank" rel="noopener noreferrer">View Source on GitHub</a>
 
     </div>
 
