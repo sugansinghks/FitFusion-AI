@@ -1,3 +1,4 @@
+
 [theme]
 base = "light"
 primaryColor = "#191919"
@@ -7,7 +8,7 @@ textColor = "#191919"
 font = "sans serif"
 
 [server]
-headless = false
+headless = true
 port = 8501
 runOnSave = false
 
