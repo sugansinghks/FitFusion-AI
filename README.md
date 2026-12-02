@@ -175,9 +175,9 @@ and is not a substitute for professional medical advice.
 
 **Sugansingh Kumaran**
 
-[GitHub](YOUR_GITHUB_URL) |
-[LinkedIn](YOUR_LINKEDIN_URL) |
-[Portfolio](YOUR_PORTFOLIO_URL)
+[GitHub](https://github.com/sugansinghks?tab=repositories) |
+[LinkedIn](linkedin.com/in/sugansingh-kumaran-998161218) |
+[Portfolio](http://127.0.0.1:5500/My_Portfolio-main/index.html)
 
 ---
 
