@@ -177,7 +177,7 @@ and is not a substitute for professional medical advice.
 
 [GitHub](https://github.com/sugansinghks?tab=repositories) |
 [LinkedIn](https://www.linkedin.com/in/sugansingh-kumaran-998161218/) |
-[Portfolio](http://127.0.0.1:5500/My_Portfolio-main/index.html)
+[Portfolio](https://sugansinghks.github.io/Personal-Portfolio/)
 
 ---
 
